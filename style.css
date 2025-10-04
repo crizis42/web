@@ -1,0 +1,499 @@
+/* CSS Reset */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Font Faces */
+@font-face {
+    font-family: "nothingFont";
+    src: url("fonts/nothing-font-5x7.otf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "nothingFontRus";
+    src: url("fonts/nothing-font.otf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+/* Layout Components */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: white;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: black;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.headerWrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    font-size: 35px;
+}
+
+.content {
+    min-height: 100vh;
+    padding-top: 120px;
+    background-image: url("images/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.footer {
+    background-color: black;
+}
+
+.footerWrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100%;
+    padding: 50px;
+    font-size: 30px;
+}
+
+/* Navigation */
+.menuList {
+    display: flex;
+    column-gap: 30px;
+    font-family: "nothingFontRus";
+}
+
+.menuLink {
+    color: white;
+    text-decoration: none;
+}
+
+/* Text Elements */
+.brandName {
+    font-family: "nothingFont", sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+.nameSurname {
+    font-family: "nothingFontRus";
+    font-size: 25px;
+    justify-content: space-between;
+}
+
+.contacts {
+    font-family: "nothingFont";
+    font-size: 20px;
+}
+
+.email {
+    font-family: "nothingFont";
+    font-size: 20px;
+}
+
+.blockHeader {
+    font-family: "nothingFontRus";
+}
+
+.blockText {
+    font-family: "nothingFontRus";
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+/* Content Blocks */
+.mainWrap {
+    padding: 80px;
+}
+
+.infoBlocksList {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.infoBlockItem {
+    width: 780px;
+    max-width: 100%;
+}
+
+.infoBlock {
+    display: flex;
+    width: 780px;
+    max-width: 100%;
+}
+
+.personInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Images */
+.blockJpg {
+    display: block;
+    width: 40vh;
+    height: 40vh;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+.peyPic {
+    width: 350px;
+    height: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    padding: 50px;
+}
+
+.gallery a img {
+    display: block;
+    max-width: 250px;
+    max-height: 250px;
+    width: auto;          
+    height: auto;
+    border: 5px solid black;
+    border-radius: 15px;
+    object-fit: cover;
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+.gallery a img:hover {
+    transform: scale(1.2);
+}
+
+/* Contact Elements */
+.contactWrap {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "nothingFontRus";
+    font-size: 35px;
+}
+
+.contactLink {
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.contactLink:hover {
+    color: crimson;
+}
+
+/* Form Elements */
+.userForm {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 100%;
+    max-width: 400px;
+}
+
+input {
+    width: 100%;
+    max-width: 350px;
+    height: 35px;
+    box-sizing: border-box;
+}
+
+textarea {
+    width: 100%;
+    max-width: 350px;
+    height: 100px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    max-width: 358px;
+    height: 40px;
+}
+
+.map {
+    width: 600px;
+    height: 450px;
+}
+/* АДАПТИВНОСТЬ */
+
+/* Планшеты (768px - 1024px) */
+@media (max-width: 1024px) {
+    .headerWrap {
+        padding: 30px;
+        font-size: 28px;
+    }
+    
+    .mainWrap {
+        padding: 40px;
+    }
+    
+    .infoBlocksList {
+        gap: 40px;
+        justify-content: center;
+    }
+    
+    .infoBlockItem,
+    .infoBlock {
+        width: 100%;
+        max-width: 600px;
+    }
+    
+    .gallery {
+        gap: 40px;
+        padding: 30px;
+    }
+    
+    .footerWrap {
+        padding: 30px;
+        font-size: 24px;
+    }
+    
+    .contactWrap {
+        font-size: 28px;
+    }
+
+    .map {
+    width: 400px;
+    height: 300px;
+    }
+}
+
+/* Мобильные устройства (до 768px) */
+@media (max-width: 768px) {
+    .headerWrap {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        font-size: 24px;
+        text-align: center;
+    }
+    
+    .menuList {
+        column-gap: 20px;
+        justify-content: center;
+    }
+    
+    .content {
+        padding-top: 160px;
+    }
+    
+    .mainWrap {
+        padding: 20px;
+    }
+    
+    .infoBlocksList {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+    
+    .infoBlockItem,
+    .infoBlock {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .blockJpg {
+        width: 80vw;
+        height: 80vw;
+        max-width: 300px;
+        max-height: 300px;
+    }
+    
+    .blockText {
+        padding-left: 0;
+        padding-top: 15px;
+        font-size: 18px;
+    }
+    
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 20px;
+    }
+    
+    .gallery a img {
+        max-width: 200px;
+        max-height: 200px;
+    }
+    
+    .footerWrap {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    .personInfo {
+        align-items: center;
+    }
+    
+    .contactWrap {
+        font-size: 24px;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .peyPic {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .userForm {
+        align-items: center;
+    }
+    
+    input,
+    textarea {
+        max-width: 280px;
+    }
+    
+    button {
+        max-width: 290px;
+    }
+
+    .map {
+    width: 320px;
+    height: 200px;
+    }
+}
+
+/* Очень маленькие экраны (до 480px) */
+@media (max-width: 480px) {
+    .headerWrap {
+        font-size: 20px;
+        padding: 15px;
+    }
+    
+    .menuList {
+        column-gap: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .content {
+        padding-top: 180px;
+    }
+    
+    .mainWrap {
+        padding: 15px;
+    }
+    
+    .blockJpg {
+        width: 90vw;
+        height: 90vw;
+        max-width: 250px;
+        max-height: 250px;
+    }
+    
+    .blockText {
+        font-size: 16px;
+    }
+    
+    .gallery a img {
+        max-width: 150px;
+        max-height: 150px;
+    }
+    
+    .footerWrap {
+        font-size: 18px;
+        padding: 15px;
+    }
+    
+    .contactWrap {
+        font-size: 20px;
+    }
+    
+    .peyPic {
+        width: 200px;
+        height: 200px;
+    }
+    
+    input,
+    textarea {
+        max-width: 250px;
+    }
+    
+    button {
+        max-width: 260px;
+    }
+
+    .map {
+    width: 240px;
+    height: 160px;
+    }
+}
+
